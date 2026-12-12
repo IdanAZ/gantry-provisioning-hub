@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Gantry · Provisioning Hub</title>
+<meta name="description" content="Gantry turns HR events into accounts and access across every system: joiner, mover and leaver automation with approvals, retries, reconciliation and a tamper-evident audit trail. Portfolio demo with synthetic data.">
+<meta name="theme-color" content="#1E1C19">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="preload" href="fonts/archivo-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="fonts/archivo-latin-700-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header id="top">
+  <button class="tb-btn" id="menuBtn" aria-label="Open menu" aria-expanded="false" aria-controls="side"><svg class="i" viewBox="0 0 16 16" aria-hidden="true"><path d="M2.5 4h11M2.5 8h11M2.5 12h11"/></svg></button>
+  <a class="brand" href="#/overview" aria-label="Gantry home">
+    <svg class="logo" viewBox="0 0 26 26" aria-hidden="true"><rect x="1" y="1" width="24" height="24" rx="4" fill="#2A2723" stroke="#3A3630"/><path d="M6.5 21L9.5 8h7l3 13" stroke="#EEEBE5" stroke-width="2" fill="none" stroke-linejoin="round" stroke-linecap="round"/><path d="M5.5 8h15" stroke="#F08A4B" stroke-width="2.2" stroke-linecap="round"/><path d="M9.5 14.5h7" stroke="#EEEBE5" stroke-width="1.6" stroke-linecap="round"/><circle cx="13" cy="11.2" r="1.5" fill="#F08A4B"/></svg>
+    <span class="bname">Gantry</span><span class="bsub">Provisioning Hub</span>
+  </a>
+  <span class="tb-sp"></span>
+  <span class="tb-clock" id="clock" title="Demo clock"></span>
+  <span class="tb-org"><span class="tb-k">Tenant</span>Kestrel Mutual Insurance</span>
+  <a class="tb-btn" href="#/managers" aria-label="For managers"><svg class="i" viewBox="0 0 16 16" aria-hidden="true"><circle cx="8" cy="8" r="6.2"/><path d="M8 7.2v4M8 4.9v.1"/></svg><span class="lbl">For managers</span></a>
+  <a class="tb-btn pri" href="#/scenario" aria-label="Live scenario"><svg class="i" viewBox="0 0 16 16" aria-hidden="true"><path d="M5 3.5v9l7-4.5z"/></svg><span class="lbl">Live scenario</span></a>
+</header>
+<nav id="side" aria-label="Main"></nav>
+<div id="scrim" hidden></div>
+<main id="main" tabindex="-1"></main>
+<div id="drawer" class="drawer" role="dialog" aria-modal="false" aria-labelledby="drH" hidden></div>
+<div id="toasts" role="status" aria-live="polite"></div>
+<script src="app.js"></script>
+</body>
+</html>

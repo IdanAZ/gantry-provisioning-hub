@@ -1,0 +1,35 @@
+finding_id,system_id,account_id,worker_id,kind,detail,severity,detected_at,status
+RC-5001,DWH,A103629,,orphan_account,"Account ""rnavon_test"" has no matching worker in the HR source of truth",high,2026-12-11 06:00:00,open
+RC-5002,CLM,A103630,,orphan_account,"Account ""svc_nakamura34"" has no matching worker in the HR source of truth",medium,2026-12-11 08:00:00,open
+RC-5003,CRM,A103631,,orphan_account,"Account ""temp_ziv83"" has no matching worker in the HR source of truth",medium,2026-12-10 16:00:00,resolved
+RC-5004,GIT,A103632,,orphan_account,"Account ""x-whitlock29"" has no matching worker in the HR source of truth",medium,2026-12-11 06:00:00,resolved
+RC-5005,MAIL,A103633,,orphan_account,"Account ""test.ziv60"" has no matching worker in the HR source of truth",medium,2026-12-11 07:00:00,resolved
+RC-5006,ERP,A103634,,orphan_account,"Account ""test.raviv64"" has no matching worker in the HR source of truth",high,2026-12-10 23:00:00,open
+RC-5007,DWH,A103635,,orphan_account,"Account ""temp_adler46"" has no matching worker in the HR source of truth",high,2026-12-11 09:00:00,open
+RC-5008,MAIL,A103636,,orphan_account,"Account ""temp_nachum41"" has no matching worker in the HR source of truth",medium,2026-12-10 22:00:00,open
+RC-5009,ERP,A103637,,orphan_account,"Account ""old.amar91"" has no matching worker in the HR source of truth",high,2026-12-10 13:00:00,open
+RC-5010,CRM,A103638,,orphan_account,"Account ""x-amar4"" has no matching worker in the HR source of truth",medium,2026-12-11 06:00:00,open
+RC-5011,DIR,A102174,W10402,leaver_enabled,Worker left on 2026-11-25 but the account is still enabled,critical,2026-12-11 04:00:00,open
+RC-5012,DIR,A101202,W10224,leaver_enabled,Worker left on 2026-11-30 but the account is still enabled,critical,2026-12-10 19:00:00,open
+RC-5013,DIR,A101699,W10316,leaver_enabled,Worker left on 2026-12-09 but the account is still enabled,critical,2026-12-10 09:00:00,open
+RC-5014,DIR,A101594,W10296,leaver_enabled,Worker left on 2026-12-10 but the account is still enabled,critical,2026-12-11 08:00:00,open
+RC-5015,DIR,,W10181,missing_account,Birthright rule expects a DIR account; none found in target,medium,2026-12-10 12:00:00,open
+RC-5016,DIR,,W10307,missing_account,Birthright rule expects a DIR account; none found in target,medium,2026-12-10 20:00:00,open
+RC-5017,DIR,,W10262,missing_account,Birthright rule expects a DIR account; none found in target,medium,2026-12-10 11:00:00,open
+RC-5018,DIR,,W10643,missing_account,Birthright rule expects a DIR account; none found in target,medium,2026-12-11 11:00:00,open
+RC-5019,DIR,,W10496,missing_account,Birthright rule expects a DIR account; none found in target,medium,2026-12-11 05:00:00,open
+RC-5020,CRM,A103634,W10578,unexpected_entitlement,"Contact export granted directly in CRM, not by a rule or approved request",high,2026-12-11 00:00:00,open
+RC-5021,CRM,A103069,W10566,unexpected_entitlement,"Contact export granted directly in CRM, not by a rule or approved request",high,2026-12-10 12:00:00,open
+RC-5022,DWH,A103635,W10233,unexpected_entitlement,"pii_reader role granted directly in DWH, not by a rule or approved request",high,2026-12-10 11:00:00,open
+RC-5023,DIR,A102455,W10454,unexpected_entitlement,"Domain Admins granted directly in DIR, not by a rule or approved request",high,2026-12-11 08:00:00,open
+RC-5024,CRM,A103636,W10596,unexpected_entitlement,"Contact export granted directly in CRM, not by a rule or approved request",high,2026-12-11 01:00:00,open
+RC-5025,CRM,A103637,W10273,unexpected_entitlement,"Contact export granted directly in CRM, not by a rule or approved request",high,2026-12-11 08:00:00,open
+RC-5026,GIT,A103638,W10540,unexpected_entitlement,"Production deploy granted directly in GIT, not by a rule or approved request",high,2026-12-11 01:00:00,open
+RC-5027,GIT,A103639,W10553,unexpected_entitlement,"Production deploy granted directly in GIT, not by a rule or approved request",high,2026-12-10 14:00:00,open
+RC-5028,GIT,A103640,W10147,unexpected_entitlement,"Production deploy granted directly in GIT, not by a rule or approved request",high,2026-12-10 19:00:00,open
+RC-5029,DIR,A102984,W10551,attribute_mismatch,"department in DIR differs from HR (""Legal & Compliance"")",low,2026-12-11 08:00:00,open
+RC-5030,DIR,A102487,W10460,attribute_mismatch,"title in DIR differs from HR (""Customer Service Agent"")",low,2026-12-11 10:00:00,open
+RC-5031,CRM,A100413,W10077,attribute_mismatch,"department in CRM differs from HR (""Customer Service"")",low,2026-12-11 10:00:00,open
+RC-5032,CRM,A101626,W10301,attribute_mismatch,"department in CRM differs from HR (""Customer Service"")",low,2026-12-11 03:00:00,open
+RC-5033,DIR,A101943,W10360,attribute_mismatch,"manager in DIR differs from HR (""W10345"")",low,2026-12-10 18:00:00,open
+RC-5034,DIR,A102554,W10472,attribute_mismatch,"manager in DIR differs from HR (""W10501"")",low,2026-12-11 10:00:00,open

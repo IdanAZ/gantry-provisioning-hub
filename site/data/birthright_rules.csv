@@ -1,0 +1,34 @@
+rule_id,dept,title_contains,ent_id,description
+BR-01,*,*,DIR-STAFF,Everyone
+BR-02,*,*,MAIL-STD,Everyone
+BR-03,*,*,VPN-STD,Everyone except contractors
+BR-04,*,*,BDG-HQ,Office-based staff
+BR-10,Claims,*,CLM-ADJ,Claims staff
+BR-11,Claims,*,MAIL-SHCLM,Claims staff
+BR-12,Claims,Fraud,CLM-FRAUD,Fraud investigators (needs approval)
+BR-13,Claims,Lead,CLM-PAY50,Team leads (needs approval)
+BR-20,Underwriting,*,PAS-INQ,Underwriters
+BR-21,Underwriting,*,CLM-VIEW,Underwriters
+BR-22,Underwriting,Manager,PAS-UW,Managers (needs approval)
+BR-30,Finance,*,ERP-VIEW,Finance staff
+BR-31,Finance,Payable,ERP-AP,AP team
+BR-32,Finance,Payable,MAIL-SHFIN,AP team
+BR-33,Finance,Controller,ERP-GL,Controllers (needs approval)
+BR-34,Finance,Treasury,ERP-PAY,Treasury (needs approval)
+BR-40,Actuarial,*,DWH-READ,Actuaries
+BR-41,Actuarial,*,CLM-VIEW,Actuaries
+BR-50,Customer Service,*,CRM-USER,Service staff
+BR-51,Customer Service,*,CRM-SVC,Service staff
+BR-52,Customer Service,*,CLM-VIEW,Service staff
+BR-60,Engineering,*,GIT-MEMBER,Engineers
+BR-61,Engineering,Data Engineer,DWH-ENG,Data engineers
+BR-62,Engineering,*,DWH-READ,Engineers
+BR-63,Engineering,Platform,GIT-PROD,Platform engineers (needs approval)
+BR-70,IT Operations,*,DIR-SRVDSK,IT Operations
+BR-71,IT Operations,Identity,DWH-READ,Identity engineers
+BR-80,People,*,ERP-VIEW,People team
+BR-81,People,Payroll,ERP-PAYROLL,Payroll (needs approval)
+BR-90,Legal & Compliance,*,DWH-READ,Compliance
+BR-91,Legal & Compliance,*,CLM-VIEW,Compliance
+BR-95,Sales,*,CRM-USER,Sales
+BR-05,*,*,DIR-CONTR,Contractors only

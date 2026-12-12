@@ -1,0 +1,10 @@
+approval_id,event_id,op_id,worker_id,ent_id,approver_role,requested_at,decided_at,decision,decided_by
+AP-4001,HR-26068,OP-70358,W10440,ERP-PAY,Financial Controller,2026-12-01 15:53:00,2026-12-01 19:46:00,approved,Financial Controller
+AP-4002,HR-26086,OP-70447,W10136,CLM-PAY50,Head of Claims,2026-12-06 09:12:00,2026-12-06 13:06:00,approved,Head of Claims
+AP-4003,HR-26094,OP-70488,W10658,CLM-FRAUD,Head of Claims,2026-12-08 14:18:00,2026-12-08 18:34:00,approved,Head of Claims
+AP-4004,HR-26107,OP-70564,W10661,CLM-FRAUD,Head of Claims,2026-12-11 07:28:00,,pending,
+AP-4005,HR-26108,OP-70576,W10662,GIT-PROD,Engineering Manager,2026-12-11 08:18:00,,pending,
+AP-4006,HR-26109,OP-70586,W10663,ERP-PAY,Financial Controller,2026-12-11 09:43:00,,pending,
+AP-4007,HR-26110,OP-70597,W10664,CLM-PAY50,Head of Claims,2026-12-11 10:10:00,,pending,
+AP-4008,HR-26111,OP-70607,W10665,ERP-PAYROLL,Head of People,2026-12-11 10:27:00,,pending,
+AP-4009,HR-26113,OP-70629,W10667,ERP-GL,Financial Controller,2026-12-11 11:35:00,,pending,

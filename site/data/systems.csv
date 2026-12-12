@@ -1,0 +1,11 @@
+system_id,name,category,protocol,mode,owner_team,rate_limit_per_min,sla_minutes
+DIR,Corporate Directory,Directory (AD/Entra-like),LDAP + SCIM 2.0,auto,IT Operations,600,5
+MAIL,Mail & Calendar,SaaS,SCIM 2.0,auto,IT Operations,300,10
+VPN,Remote Access,Network,Directory group,auto,IT Operations,600,10
+CLM,ClaimsCore,Line-of-business app,REST API,auto,Claims,120,15
+CRM,Quill CRM,SaaS,SCIM 2.0,auto,Sales,200,15
+ERP,Ledgerline ERP,Finance app,REST API,auto,Finance,100,15
+DWH,Analytics Warehouse,Database,JDBC (SQL GRANT),auto,Engineering,300,10
+GIT,Code Forge,SaaS,SCIM 2.0,auto,Engineering,200,10
+PAS,Policy Admin (mainframe),Legacy system,Ticket to ServiceDesk,manual,Underwriting,0,1440
+BDG,Building Access,Physical security,Ticket to ServiceDesk,manual,Facilities,0,1440

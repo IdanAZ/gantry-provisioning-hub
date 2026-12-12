@@ -1,0 +1,32 @@
+import puppeteer from 'puppeteer-core';
+const BASE = process.env.BASE || 'http://127.0.0.1:8950/'; const OUT = process.env.OUT || '/workspace/provisioning_hub/screenshots/';
+const sleep = ms => new Promise(r => setTimeout(r, ms));
+const b = await puppeteer.launch({ executablePath: '/usr/bin/google-chrome', headless: true, args: ['--no-sandbox'] });
+const only = process.argv.slice(2);
+async function shoot(name, w, h, hash, wait = 900, full = false, pre) {
+  if (only.length && !only.includes(name)) return;
+  const p = await b.newPage(); const mob = w < 500; await p.setViewport({ width: w, height: h, deviceScaleFactor: mob ? 3 : 1, isMobile: mob, hasTouch: mob });
+  await p.goto(BASE + '#/overview', { waitUntil: 'networkidle0' }); await p.evaluate(() => localStorage.clear()); 
+  await p.goto(BASE + hash, { waitUntil: 'networkidle0' }); await p.reload({ waitUntil: 'networkidle0' });
+  if (pre) await pre(p);
+  await sleep(wait); await p.screenshot({ path: OUT + name + '.png', fullPage: full }); await p.close(); console.log('shot', name);
+}
+await shoot('desktop_overview', 1440, 900, '#/overview', 1500, true);
+await shoot('desktop_scn_joiner_provision', 1440, 900, '#/scenario/joiner/6', 5200);
+await shoot('desktop_scn_joiner_rules', 1440, 900, '#/scenario/joiner/3', 3500);
+await shoot('desktop_scn_mover_sod', 1440, 900, '#/scenario/mover/3', 3800);
+await shoot('desktop_scn_leaver_find', 1440, 900, '#/scenario/leaver/2', 3800);
+await shoot('desktop_finale_joiner', 1440, 900, '#/scenario/joiner/8', 1800, true);
+await shoot('desktop_finale_leaver', 1440, 900, '#/scenario/leaver/6', 1800, true);
+await shoot('desktop_connectors', 1440, 900, '#/connectors', 1200, true);
+await shoot('desktop_queue_dlq', 1440, 900, '#/queue/dead_letter', 1200);
+await shoot('desktop_recon', 1440, 900, '#/recon', 1200, true);
+await shoot('desktop_rules', 1440, 900, '#/rules', 1000, true);
+await shoot('desktop_data', 1440, 900, '#/data', 9000, true);
+await shoot('desktop_audit', 1440, 900, '#/audit', 1000);
+await shoot('desktop_managers', 1440, 900, '#/managers', 800, true);
+await shoot('desktop_simulate', 1440, 900, '#/events/new/mover', 800);
+await shoot('phone_overview', 390, 844, '#/overview', 1500);
+await shoot('phone_scn_joiner', 390, 844, '#/scenario/joiner/6', 5200, true);
+await shoot('phone_finale_joiner', 390, 844, '#/scenario/joiner/8', 1800, true);
+await b.close();

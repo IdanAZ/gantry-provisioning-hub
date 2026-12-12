@@ -1,0 +1,32 @@
+ent_id,system_id,name,sensitive,approver_role
+DIR-STAFF,DIR,All Staff group,False,
+DIR-CONTR,DIR,Contractors group,False,
+DIR-ADMIN,DIR,Domain Admins,True,CISO
+DIR-SRVDSK,DIR,Helpdesk Operators,False,
+MAIL-STD,MAIL,Standard mailbox,False,
+MAIL-SHCLM,MAIL,claims@ shared mailbox,False,
+MAIL-SHFIN,MAIL,ap@ shared mailbox,False,
+VPN-STD,VPN,Remote access (standard),False,
+VPN-PRIV,VPN,Remote access (privileged network),True,CISO
+CLM-VIEW,CLM,Claims viewer,False,
+CLM-ADJ,CLM,Claims adjuster,False,
+CLM-PAY50,CLM,Payout approval > $50k,True,Head of Claims
+CLM-FRAUD,CLM,Fraud case access,True,Head of Claims
+CRM-USER,CRM,CRM user,False,
+CRM-EXPORT,CRM,Contact export,True,Data Protection Officer
+CRM-SVC,CRM,Service console,False,
+ERP-VIEW,ERP,Finance read-only,False,
+ERP-AP,ERP,AP invoice entry,False,
+ERP-PAY,ERP,Payment release,True,Financial Controller
+ERP-GL,ERP,GL journal posting,True,Financial Controller
+ERP-PAYROLL,ERP,Payroll run,True,Head of People
+DWH-READ,DWH,analyst_read role,False,
+DWH-PII,DWH,pii_reader role,True,Data Protection Officer
+DWH-ENG,DWH,etl_writer role,False,
+DWH-ADMIN,DWH,dwh_admin role,True,CISO
+GIT-MEMBER,GIT,Org member,False,
+GIT-PROD,GIT,Production deploy,True,Engineering Manager
+PAS-INQ,PAS,Policy inquiry,False,
+PAS-UW,PAS,Underwriting maintenance,True,Underwriting Manager
+BDG-HQ,BDG,HQ floors badge,False,
+BDG-DC,BDG,Data centre badge,True,CISO
