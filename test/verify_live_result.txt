@@ -1,0 +1,102 @@
+PASS view overview renders ("Provisioning overview")
+PASS view overview: 15 tooltips, all KPIs and panels explained  
+PASS view scenario/joiner renders ("Live scenario")
+PASS view scenario/joiner: 7 tooltips, all KPIs and panels explained  
+PASS view events renders ("HR events")
+PASS view events: 1 tooltips, all KPIs and panels explained  
+PASS view events/new/joiner renders ("Simulate an HR event")
+PASS view events/new/joiner: 3 tooltips, all KPIs and panels explained  
+PASS view events/new/mover renders ("Simulate an HR event")
+PASS view events/new/mover: 3 tooltips, all KPIs and panels explained  
+PASS view events/new/leaver renders ("Simulate an HR event")
+PASS view events/new/leaver: 3 tooltips, all KPIs and panels explained  
+PASS view event/HR-26001 renders ("Joiner: Rafael Halevi")
+PASS view event/HR-26001: 8 tooltips, all KPIs and panels explained  
+PASS view queue renders ("Provisioning queue")
+PASS view queue: 7 tooltips, all KPIs and panels explained  
+PASS view queue/dead_letter renders ("Provisioning queue")
+PASS view queue/dead_letter: 7 tooltips, all KPIs and panels explained  
+PASS view approvals renders ("Approvals")
+PASS view approvals: 7 tooltips, all KPIs and panels explained  
+PASS view connectors renders ("Connectors")
+PASS view connectors: 43 tooltips, all KPIs and panels explained  
+PASS view rules renders ("Birthright rules")
+PASS view rules: 6 tooltips, all KPIs and panels explained  
+PASS view recon renders ("Reconciliation")
+PASS view recon: 8 tooltips, all KPIs and panels explained  
+PASS view audit renders ("Audit trail")
+PASS view audit: 3 tooltips, all KPIs and panels explained  
+PASS view managers renders ("Gantry in plain English")
+PASS view managers: 1 tooltips, all KPIs and panels explained  
+PASS hovering a KPI shows its explanation
+PASS keyboard focus on an info button shows the tooltip
+PASS scenario plays by itself (step 1 → step 2)
+PASS pause holds the current step
+PASS joiner: outcome screen with 6 KPIs, 5 per-system rows, recap and before/after
+PASS joiner: outcome links to event HR-S0001 and its audit trail
+PASS joiner: replay / next / try-it-yourself buttons
+PASS joiner: KPI values are clean (4 | 7 | 5 | 2m 20s | 3 days | 1)
+PASS joiner: 26 audit records written for the run
+PASS joiner: event page opens (Joiner: Maya Levin)
+PASS mover: outcome screen with 6 KPIs, 4 per-system rows, recap and before/after
+PASS mover: outcome links to event HR-S0018 and its audit trail
+PASS mover: replay / next / try-it-yourself buttons
+PASS mover: KPI values are clean (3 | 3 | 1 | 0 min | 14s | 5 days)
+PASS mover: 18 audit records written for the run
+PASS mover: event page opens (Mover: Daniel Ortiz)
+PASS leaver: outcome screen with 6 KPIs, 7 per-system rows, recap and before/after
+PASS leaver: outcome links to event HR-S0028 and its audit trail
+PASS leaver: replay / next / try-it-yourself buttons
+PASS leaver: KPI values are clean (5 | 6 | 7 | 0 | 9s | 3+ days)
+PASS leaver: 16 audit records written for the run
+PASS leaver: event page opens (Leaver: Ruth Navon)
+PASS leaver changed the data: Ruth terminated, orphan disabled, RC-5001 resolved, only ticket systems pending (BDG,PAS)
+PASS mover changed the data: Daniel in Finance, no Claims access, ERP account
+PASS joiner created Maya Levin in the workforce
+PASS recap timeline jumps back to a step
+PASS ClaimsCore connector paused
+PASS preview shows the birthright access before sending
+PASS simulated joiner HR-S0036: 5/10 done, ClaimsCore ops wait while paused
+PASS after resume the event completes: completed, 5 accounts (succeeded,succeeded,succeeded,succeeded,succeeded,succeeded,succeeded,succeeded,succeeded,succeeded)
+PASS simulated joiner reaches Completed, ticket closed by ServiceDesk
+PASS event page shows the outcome summary
+PASS approving AP-4004 releases its operation (succeeded)
+PASS rejecting cancels the operation
+PASS replayed OP-70639 from the dead-letter queue and it succeeded
+PASS operation drawer shows the request sent to the target
+PASS Escape closes the drawer
+PASS reconciliation fix for RC-5002 ran and resolved it
+PASS accepting a finding as an exception records it
+PASS run reconciliation completes and is audited
+PASS audit hash chain verifies:  All 1,546 records re-hashed with SHA-256 in 16 ms
+PASS tampering with a record is detected at the right place
+PASS session changes survive a reload
+PASS SQL preset "Time to provision": 4 rows 
+PASS SQL preset "Connector reliability": 10 rows 
+PASS SQL preset "Orphaned accounts": 32 rows 
+PASS SQL preset "Birthright drift": 10 rows 
+PASS SQL preset "Leaver SLA": 18 rows 
+PASS SQL preset "Approval ageing": 4 rows 
+PASS SQL preset "Daily throughput": 29 rows 
+PASS SQL preset "Audit chain check": 1 rows 
+PASS SQL audit chain check: 0 broken links
+PASS SQL sees this session’s events (live tables)
+PASS SQL errors are shown inline
+PASS phone overview: no sideways scroll (390px)
+PASS phone scenario/joiner/6: no sideways scroll (390px)
+PASS phone scenario/leaver/6: no sideways scroll (390px)
+PASS phone events: no sideways scroll (390px)
+PASS phone event/HR-26001: no sideways scroll (390px)
+PASS phone queue: no sideways scroll (390px)
+PASS phone approvals: no sideways scroll (390px)
+PASS phone connectors: no sideways scroll (390px)
+PASS phone rules: no sideways scroll (390px)
+PASS phone recon: no sideways scroll (390px)
+PASS phone audit: no sideways scroll (390px)
+PASS phone managers: no sideways scroll (390px)
+PASS phone events/new: no sideways scroll (390px)
+PASS phone menu opens
+PASS phone menu navigates and closes
+PASS no console errors, warnings or failed requests
+
+100 PASS, 0 FAIL
